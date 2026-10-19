@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="170" viewBox="0 0 200 170" role="img" aria-label="Synapkey – Learning assistant">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .card { animation: fade .5s ease-out 6.7s both; }
+    .logo { transform-box: fill-box; transform-origin: center; animation: pop .55s cubic-bezier(.3,1.6,.5,1) 6.8s both; }
+    .txt  { animation: rise .5s cubic-bezier(.2,.8,.2,1) 7.05s both; }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 1.2s ease-out 7.0s both; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes pop  { from { transform: scale(0); } to { transform: scale(1); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes ring { from { transform: scale(.8); opacity: .7; } to { transform: scale(1.6); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .ring { display: none; } }
+  </style>
+  <g class="card">
+    <rect x="0.5" y="0.5" width="199" height="169" rx="14" fill="#0d1117" stroke="#30363d"/>
+  </g>
+  <circle cx="100" cy="62" r="30" fill="none" stroke="#bc8cff" stroke-width="2" class="ring" opacity="0"/>
+  <g class="logo">
+    <rect x="70" y="32" width="60" height="60" rx="15" fill="#bc8cff" fill-opacity="0.13" stroke="#bc8cff" stroke-opacity="0.45"/>
+    <g transform="translate(73.6 35.6) scale(1.2)"><path d="M9 12 L13 18 M9 32 L13 26" stroke="#bc8cff" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="12" r="2.2" fill="#bc8cff"/><circle cx="9" cy="32" r="2.2" fill="#bc8cff"/><circle cx="16" cy="22" r="5.5" fill="none" stroke="#bc8cff" stroke-width="2.4"/><path d="M21.5 22 H34 M29 22 V27 M34 22 V26" fill="none" stroke="#bc8cff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g class="txt">
+    <text x="100" y="122" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#f0f6fc">Synapkey</text>
+    <text x="100" y="144" text-anchor="middle" class="sans" font-size="12.5" fill="#8b949e">Learning assistant</text>
+  </g>
+</svg>

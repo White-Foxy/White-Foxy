@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-labelledby="t d">
+  <title id="t">Life is like Git</title>
+  <desc id="d">"Life is like Git — nothing will change if you don't commit." above an animated git graph that fades into the e-mail address dev@elias-wyss.ch.</desc>
+  <defs>
+    <linearGradient id="hl" x1="0" x2="1">
+      <stop offset="0" stop-color="#79c0ff"/><stop offset="1" stop-color="#d2a8ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H0 V24" fill="none" stroke="#c9d1d9" stroke-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="fadeR" x1="0" x2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset=".08" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset=".92" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="840" height="320" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .meta { font-size: 13px; fill: #7d8590; }
+    .meta b { fill: #d29922; }
+    .big  { font-size: 46px; font-weight: 800; fill: #f0f6fc; letter-spacing: -1px; }
+    .line { font-size: 22px; fill: #8b949e; }
+    .em   { fill: url(#hl); font-weight: 700; }
+
+    .draw { stroke-dasharray: var(--len); animation: draw 1.4s cubic-bezier(.4,0,.2,1) both; }
+    @keyframes draw { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+    .pop  { transform-box: fill-box; transform-origin: center; animation: pop .45s cubic-bezier(.3,1.6,.5,1) both; }
+    @keyframes pop { from { transform: scale(0); } to { transform: scale(1); } }
+    .pulse { animation: fadeIn .4s both; filter: drop-shadow(0 0 4px currentColor); }
+    .rise { animation: rise .8s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .shine { animation: shine 3s ease-in-out 2.4s infinite; }
+    @keyframes shine { 0%,100% { opacity: 1; } 50% { opacity: .6; } }
+
+    .gout { animation: gout .9s ease-in 5s both; }
+    @keyframes gout { from { opacity: 1; } to { opacity: 0; transform: translateY(6px); } }
+    .mail { animation: rise .7s cubic-bezier(.2,.8,.2,1) 5.8s both; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .pulse, .gout { display: none; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="840" height="320" fill="#0d1117"/>
+    <rect width="840" height="320" fill="url(#grid)"/>
+
+    <text x="420" y="58" text-anchor="middle" class="mono meta rise">commit&#160;<tspan fill="#d29922">4b825dc</tspan>&#160;&#160;·&#160;&#160;<tspan fill="#39c5cf">(HEAD → main)</tspan></text>
+    <text x="420" y="118" text-anchor="middle" class="sans big rise" style="animation-delay:.3s">Life is like Git.</text>
+    <text x="420" y="160" text-anchor="middle" class="sans line rise" style="animation-delay:.7s">Nothing will change if you don't <tspan class="em shine">commit.</tspan></text>
+
+    <g class="gout">
+    <path d="M-10 250 H850" stroke="#58a6ff" stroke-width="3" fill="none" class="draw" style="--len:860;animation-delay:.2s"/>
+    <path id="b0" d="M110 250 C150 250 150 214 190 214 L330 214 C370 214 370 250 410 250" stroke="#3fb950" stroke-width="3" fill="none" stroke-linecap="round" class="draw" style="--len:420;animation-delay:0.60s"/>
+    <path id="b1" d="M300 250 C340 250 340 288 380 288 L540 288 C580 288 580 250 620 250" stroke="#d2a8ff" stroke-width="3" fill="none" stroke-linecap="round" class="draw" style="--len:420;animation-delay:0.95s"/>
+    <path id="b2" d="M520 250 C560 250 560 214 600 214 L700 214 C740 214 740 250 780 250" stroke="#f0883e" stroke-width="3" fill="none" stroke-linecap="round" class="draw" style="--len:420;animation-delay:1.30s"/>
+    <circle cx="60" cy="250" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="3" class="pop" style="animation-delay:0.40s"/>
+    <circle cx="110" cy="250" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="3" class="pop" style="animation-delay:0.58s"/>
+    <circle cx="300" cy="250" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="3" class="pop" style="animation-delay:0.76s"/>
+    <circle cx="410" cy="250" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="3" class="pop" style="animation-delay:0.94s"/>
+    <circle cx="520" cy="250" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="3" class="pop" style="animation-delay:1.12s"/>
+    <circle cx="620" cy="250" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="3" class="pop" style="animation-delay:1.30s"/>
+    <circle cx="780" cy="250" r="6" fill="#0d1117" stroke="#58a6ff" stroke-width="3" class="pop" style="animation-delay:1.48s"/>
+    <circle cx="230" cy="214" r="6" fill="#0d1117" stroke="#3fb950" stroke-width="3" class="pop" style="animation-delay:1.00s"/>
+    <circle cx="290" cy="214" r="6" fill="#0d1117" stroke="#3fb950" stroke-width="3" class="pop" style="animation-delay:1.15s"/>
+    <circle cx="430" cy="288" r="6" fill="#0d1117" stroke="#d2a8ff" stroke-width="3" class="pop" style="animation-delay:1.35s"/>
+    <circle cx="490" cy="288" r="6" fill="#0d1117" stroke="#d2a8ff" stroke-width="3" class="pop" style="animation-delay:1.50s"/>
+    <circle cx="650" cy="214" r="6" fill="#0d1117" stroke="#f0883e" stroke-width="3" class="pop" style="animation-delay:1.70s"/>
+    <circle r="3.5" fill="#3fb950" class="pulse" style="color:#3fb950;animation-delay:2.2s"><animateMotion dur="4.5s" begin="2.2s" repeatCount="indefinite" path="M110 250 C150 250 150 214 190 214 L330 214 C370 214 370 250 410 250"/></circle>
+    <circle r="3.5" fill="#d2a8ff" class="pulse" style="color:#d2a8ff;animation-delay:2.5s"><animateMotion dur="5.2s" begin="2.8s" repeatCount="indefinite" path="M300 250 C340 250 340 288 380 288 L540 288 C580 288 580 250 620 250"/></circle>
+    <circle r="3.5" fill="#f0883e" class="pulse" style="color:#f0883e;animation-delay:2.8s"><animateMotion dur="4.0s" begin="3.4s" repeatCount="indefinite" path="M520 250 C560 250 560 214 600 214 L700 214 C740 214 740 250 780 250"/></circle>
+    <circle r="3.5" fill="#58a6ff" class="pulse" style="color:#58a6ff;animation-delay:2s"><animateMotion dur="7s" begin="2s" repeatCount="indefinite" path="M-10 250 H850"/></circle>
+    </g>
+
+    <g class="mail">
+      <rect x="305" y="226" width="230" height="44" rx="22" fill="#161b22" stroke="#30363d"/>
+      <path d="M323 241 h20 v13 h-20 z M323 241 l10 7.5 l10 -7.5" fill="none" stroke="#79c0ff" stroke-width="1.8" stroke-linejoin="round"/>
+      <text x="438" y="253" text-anchor="middle" class="mono" font-size="15" fill="#e6edf3">dev@elias-wyss.ch</text>
+    </g>
+
+    <rect width="840" height="320" fill="url(#fadeR)" pointer-events="none"/>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="319" rx="16" fill="none" stroke="#30363d"/>
+</svg>

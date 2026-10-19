@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="170" viewBox="0 0 200 170" role="img" aria-label="Shellmate – AI in your terminal">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .card { animation: fade .5s ease-out 6.3s both; }
+    .logo { transform-box: fill-box; transform-origin: center; animation: pop .55s cubic-bezier(.3,1.6,.5,1) 6.4s both; }
+    .txt  { animation: rise .5s cubic-bezier(.2,.8,.2,1) 6.65s both; }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 1.2s ease-out 6.6s both; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes pop  { from { transform: scale(0); } to { transform: scale(1); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes ring { from { transform: scale(.8); opacity: .7; } to { transform: scale(1.6); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .ring { display: none; } }
+  </style>
+  <g class="card">
+    <rect x="0.5" y="0.5" width="199" height="169" rx="14" fill="#0d1117" stroke="#30363d"/>
+  </g>
+  <circle cx="100" cy="62" r="30" fill="none" stroke="#3fb950" stroke-width="2" class="ring" opacity="0"/>
+  <g class="logo">
+    <rect x="70" y="32" width="60" height="60" rx="15" fill="#3fb950" fill-opacity="0.13" stroke="#3fb950" stroke-opacity="0.45"/>
+    <g transform="translate(73.6 35.6) scale(1.2)"><path d="M13 15 L21 22 L13 29" fill="none" stroke="#3fb950" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 30 H32" stroke="#3fb950" stroke-width="3" stroke-linecap="round"/></g>
+  </g>
+  <g class="txt">
+    <text x="100" y="122" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#f0f6fc">Shellmate</text>
+    <text x="100" y="144" text-anchor="middle" class="sans" font-size="12.5" fill="#8b949e">AI in your terminal</text>
+  </g>
+</svg>
