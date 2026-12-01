@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Elias-Phy-Ja/Lernperiode-2"><img src="./projects/shellmate.svg" alt="Shellmate" width="24%"></a>
-  <a href="https://github.com/Elias-Phy-Ja/semestria"><img src="./projects/semestria.svg" alt="Semestria" width="24%"></a>
+  <a href="https://github.com/White-Foxy/Lernperiode-2"><img src="./projects/shellmate.svg" alt="Shellmate" width="24%"></a>
+  <a href="https://github.com/White-Foxy/semestria"><img src="./projects/semestria.svg" alt="Semestria" width="24%"></a>
   <a href="https://synapkey.ch"><img src="./projects/synapkey.svg" alt="Synapkey" width="24%"></a>
   <a href="https://polymotion.ch"><img src="./projects/polymotion.svg" alt="PolyMotion" width="24%"></a>
 </p>
